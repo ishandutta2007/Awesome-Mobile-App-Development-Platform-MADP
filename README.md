@@ -61,7 +61,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending)*
+*Sorted by GitHub_Stars (descending)*
 
 - **[Flutter (`flutter/flutter`)](https://github.com/flutter/flutter)** [![GitHub Repo stars](https://img.shields.io/github/stars/flutter/flutter?style=social&color=white)](https://github.com/flutter/flutter/stargazers)  
   Google's BSD-3-Clause open-source UI toolkit for compiling natively compiled mobile, web, and desktop applications from a single Dart codebase.
